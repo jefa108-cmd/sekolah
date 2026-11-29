@@ -1,0 +1,2 @@
+# sekolah
+menyimpan web sekolah
